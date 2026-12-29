@@ -14,9 +14,7 @@ Bash TUI Toolkit
 [![pre-commit](https://img.shields.io/badge/%E2%9A%93%20%20pre--commit-enabled-success)](https://pre-commit.com/)
 [![GitHub Downloads (all assets, all releases)](https://img.shields.io/github/downloads/timo-reymann/bash-tui-toolkit/total)](https://github.com/timo-reymann/bash-tui-toolkit/releases)
 
-<p align="center">
-    Toolkit to create interactive and shiny terminal UIs using plain bash builtins
-</p>
+Toolkit to create interactive and shiny terminal UIs using plain bash builtins
 
 ## Background
 
