@@ -1,5 +1,11 @@
 Bash TUI Toolkit
 ===
+
+<p align="center">
+	<img width="300" src="./.github/images/logo.png">
+    <br />
+</p>
+
 [![Standard Readme Style](https://img.shields.io/badge/readme%20style-standard-brightgreen.svg?style=flat-square)](https://github.com/RichardLitt/standard-readme)
 [![LICENSE](https://img.shields.io/github/license/timo-reymann/gpg-key-creation-assistant)](https://github.com/timo-reymann/bash-tui-toolkit/blob/main/LICENSE)
 [![CircleCI](https://circleci.com/gh/timo-reymann/bash-tui-toolkit.svg?style=shield)](https://app.circleci.com/pipelines/github/timo-reymann/bash-tui-toolkit)
@@ -9,8 +15,6 @@ Bash TUI Toolkit
 [![GitHub Downloads (all assets, all releases)](https://img.shields.io/github/downloads/timo-reymann/bash-tui-toolkit/total)](https://github.com/timo-reymann/bash-tui-toolkit/releases)
 
 <p align="center">
-	<img width="300" src="./.github/images/logo.png">
-    <br />
     Toolkit to create interactive and shiny terminal UIs using plain bash builtins
 </p>
 
