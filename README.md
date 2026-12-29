@@ -1,5 +1,12 @@
 Bash TUI Toolkit
 ===
+
+<p align="center">
+	<img width="300" src="./.github/images/logo.png">
+    <br />
+</p>
+
+[![Standard Readme Style](https://img.shields.io/badge/readme%20style-standard-brightgreen.svg?style=flat-square)](https://github.com/RichardLitt/standard-readme)
 [![LICENSE](https://img.shields.io/github/license/timo-reymann/gpg-key-creation-assistant)](https://github.com/timo-reymann/bash-tui-toolkit/blob/main/LICENSE)
 [![CircleCI](https://circleci.com/gh/timo-reymann/bash-tui-toolkit.svg?style=shield)](https://app.circleci.com/pipelines/github/timo-reymann/bash-tui-toolkit)
 [![GitHub Release](https://img.shields.io/github/v/tag/timo-reymann/bash-tui-toolkit?label=version)](https://github.com/timo-reymann/bash-tui-toolkit/releases)
@@ -7,25 +14,22 @@ Bash TUI Toolkit
 [![pre-commit](https://img.shields.io/badge/%E2%9A%93%20%20pre--commit-enabled-success)](https://pre-commit.com/)
 [![GitHub Downloads (all assets, all releases)](https://img.shields.io/github/downloads/timo-reymann/bash-tui-toolkit/total)](https://github.com/timo-reymann/bash-tui-toolkit/releases)
 
-<p align="center">
-	<img width="300" src="./.github/images/logo.png">
-    <br />
-    Toolkit to create interactive and shiny terminal UIs using plain bash builtins
-</p>
+Toolkit to create interactive and shiny terminal UIs using plain bash builtins
 
-## Features
+## Background
 
-- clean and standardized API
-- provide a simple and clear default set of elements to use creating an interactive terminal UI
-- clean and minimalistic design
-- zero dependencies to be installed
-- parts can be used modular
+Providing a clean bash UI sometimes becomes a mess and interactivity is hard to achieve especially when it should be
+portable.
 
-## Requirements
+The target is to provide a simple-to-use toolkit that can be dropped into any bash script and is compatible no matter
+the target system.
+
+## Install
+
+### Requirements
 
 - [bash 3+](https://www.gnu.org/software/bash/)
 
-## Installation
 
 ### Download and include in your scripts
 
@@ -58,13 +62,13 @@ For a list of available modules and their documentation please check the [docs](
 
 For a complete playground demo check [test.sh](./test.sh).
 
-## Motivation
+## Features
 
-Providing a clean bash UI sometimes becomes a mess and interactivity is hard to achieve especially when it should be
-portable.
-
-The target is to provide a simple-to-use toolkit that can be dropped into any bash script and is compatible no matter
-the target system.
+- clean and standardized API
+- provide a simple and clear default set of elements to use creating an interactive terminal UI
+- clean and minimalistic design
+- zero dependencies to be installed
+- parts can be used modular
 
 ## Documentation
 
@@ -109,7 +113,6 @@ make generate-docs
 This builds the documentation inside a docker container and updates the
 repo locally. Afterwards just commit the docs with your code changes
 
-
 ## Credits
 
 - Logo
@@ -119,3 +122,7 @@ repo locally. Afterwards just commit the docs with your code changes
 ## Alternatives
 - [kahkhang/Inquirer.sh](https://github.com/kahkhang/Inquirer.sh) - List, Checkbox and Text Input with more advanced
   validation
+
+## License
+
+This project is licensed under the terms of the [LICENSE](./LICENSE) file.
