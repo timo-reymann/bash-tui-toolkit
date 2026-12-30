@@ -256,15 +256,14 @@ checkbox() {
             enter) break;;
             space)
                 local found=0;
-                for item in "${checked[@]}"; do
-                    if [ "$item" == "$selected" ]; then
+                for item in "${!checked[@]}"; do
+                    if [ "${checked[item]}" == "$selected" ]; then
+                        unset 'checked[item]'
                         found=1
                         break;
                     fi
                 done
-                if [ $found -eq 1 ]; then
-                    checked=( "${checked[@]/$selected}" )
-                else
+                if [ "$found" -eq 0 ]; then
                     checked+=("${selected}")
                 fi
                 ;;
