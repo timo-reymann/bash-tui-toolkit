@@ -1,3 +1,9 @@
+## [1.10.4](https://github.com/timo-reymann/bash-tui-toolkit/compare/1.10.3...1.10.4) (2026-12-30)
+
+### Bug Fixes
+
+* preserve other checkbox selections on deselection ([90e8210](https://github.com/timo-reymann/bash-tui-toolkit/commit/90e82103118301b2633587ca13e0ac75763e49f4))
+
 ## [1.10.3](https://github.com/timo-reymann/bash-tui-toolkit/compare/1.10.2...1.10.3) (2026-05-04)
 
 ### Bug Fixes
